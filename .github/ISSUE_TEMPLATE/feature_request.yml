@@ -1,0 +1,58 @@
+name: Feature request
+description: Suggest an improvement for NetScope
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Describe the problem and the change you would like. Scan only networks you own or are authorized to test.
+  - type: input
+    id: version
+    attributes:
+      label: NetScope version
+      description: The version you are using, for example 1.0.1, or "not installed" if this is a new idea.
+      placeholder: "1.0.1"
+    validations:
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS / platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux (build or tests only)
+        - Other
+        - Not applicable
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What is missing or difficult today? Include steps if this relates to a current workflow.
+      placeholder: When I scan a subnet, I cannot ...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How would you like NetScope to behave?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Other approaches you tried or thought about.
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, mockups, or other details that help explain the request.
+    validations:
+      required: false

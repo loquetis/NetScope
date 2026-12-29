@@ -146,3 +146,7 @@ dotnet run --project src/NetScope/NetScope.csproj
 - The credential dialog does not show a save checkbox. Windows itself is not asked to persist the credential.
 - IPv4 only. One scan accepts at most 65,536 hosts.
 - The first launch of the single-file exe unpacks native libraries into a temporary folder. That can make the first start slower, and some antivirus tools scan it.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and submit pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
