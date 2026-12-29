@@ -1,0 +1,73 @@
+name: Bug report
+description: Report a problem with NetScope
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Scan only networks you own or are authorized to test. Do not paste credentials or scan results from networks you are not allowed to share.
+
+        For security problems, do not open a public issue. Follow the [security policy](https://github.com/loquetis/NetScope/security/policy).
+  - type: input
+    id: version
+    attributes:
+      label: NetScope version
+      description: The version shown in the app or README, for example 1.0.1. If you built from source, include the commit.
+      placeholder: "1.0.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS / platform
+      description: NetScope runs on Windows. Tests and the core library can also be built on Linux.
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux (build or tests only)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      description: For example Windows 11 24H2, or the Linux distribution if you are reporting a build or test failure.
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do? Include the target, port mode, and any actions such as export, RDP, SSH, or SMB listing.
+      placeholder: |
+        1. Start NetScope
+        2. Enter target ...
+        3. Click Scan
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect NetScope to do?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Include any error message shown in the window.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste relevant output or drag in screenshots. Remove credentials and any data you should not share.
+      render: shell
+    validations:
+      required: false
